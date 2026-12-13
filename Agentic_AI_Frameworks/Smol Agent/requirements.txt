@@ -1,0 +1,4 @@
+google-generativeai
+gradio
+litellm
+smolagents[litellm,openai,toolkit]

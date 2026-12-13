@@ -1,0 +1,4 @@
+# After installing, download the spaCy model once:
+#   python -m spacy download en_core_web_sm
+gradio
+spacy

@@ -1,0 +1,6 @@
+langchain
+langchain-experimental
+langchain-google-genai
+pandas
+python-dotenv
+tabulate

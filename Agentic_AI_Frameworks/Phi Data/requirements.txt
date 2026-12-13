@@ -1,0 +1,7 @@
+duckduckgo-search
+groq
+openai
+phidata
+python-dotenv
+streamlit
+yfinance

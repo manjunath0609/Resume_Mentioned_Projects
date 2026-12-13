@@ -1,0 +1,7 @@
+# google.colab (Drive mounting) is only available inside Google Colab, so it is not listed here.
+gradio
+matplotlib
+numpy
+opencv-python
+pillow
+tensorflow

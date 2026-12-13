@@ -1,0 +1,9 @@
+# Ollama itself is a separate app (https://ollama.com). After installing it, pull the model:
+#   ollama pull llama3.2:3b
+gradio
+kagglehub
+matplotlib
+numpy
+ollama
+pandas
+scikit-learn

@@ -1,0 +1,7 @@
+gradio
+matplotlib
+nltk
+numpy
+pandas
+pillow
+scikit-learn
