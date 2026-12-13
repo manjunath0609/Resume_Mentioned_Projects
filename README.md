@@ -9,33 +9,19 @@ A collection of hands-on projects in Machine Learning, Deep Learning, NLP, Compu
 | # | Project | One-line description (with tech) |
 |---|---------|----------------------------------|
 | 1 | [LLM Guardrails](#1-llm-guardrails) | FastAPI app that checks prompts and LLM responses for harmful keywords, prompt injection and leaked secrets, using Pydantic, the OpenAI SDK and Vercel AI Gateway. |
-
 | 2 | [RAG PDF Assistant](#2-rag-pdf-assistant) | Answers questions from an uploaded PDF using LangChain, OpenAI embeddings and a FAISS vector store, with a Gradio UI. |
-
 | 3 | [Multi-Agent System](#3-multi-agent-system-autogen) | Teams of AutoGen agents that discuss and solve tasks in a Streamlit chat app, powered by NVIDIA NIM models. |
-
 | 4 | [Chatbot with LLMOps](#4-chatbot-with-llmops-langsmith) | Gemini chatbot built with LangChain and Gradio, with every call traced and monitored in LangSmith. |
-
 | 5 | [Image Classification (Binary)](#5-image-classification-binary-cnn) | CNN built with TensorFlow/Keras that classifies images into two classes, with OpenCV and a Gradio demo. |
-
 | 6 | [Next Word Prediction](#6-next-word-prediction-lstm) | LSTM in TensorFlow/Keras trained on NLTK Gutenberg books to predict the next word, with Gradio. |
-
 | 7 | [Customer Feedback Analysis](#7-customer-feedback-analysis) | Restaurant review sentiment classifier using NLTK preprocessing, CountVectorizer and Logistic Regression (scikit-learn). |
-
 | 8 | [Customer Segmentation](#8-customer-segmentation-k-means) | K-Means clustering of mall customers with the elbow method, using scikit-learn, pandas and Matplotlib. |
-
 | 9 | [Sales Forecasting](#9-sales-forecasting-linear-regression) | Monthly sales forecast with Linear Regression on trend and seasonal features (scikit-learn, pandas, kagglehub). |
-
 | 10 | [Business Automation with Ollama](#10-business-automation-with-ollama) | Employee performance analyser that combines a Random Forest risk model with a local Llama model served by Ollama. |
-
 | 11 | [Text Summarization](#11-text-summarization) | Extractive summarizer that scores sentences by word frequency using spaCy, with a Gradio UI. |
-
 | 12 | [Web Scraping](#12-web-scraping-books-website) | Scrapes book titles, prices and ratings from books.toscrape.com with Beautiful Soup and Requests, then charts them. |
-
 | 13 | [Image Segmentation (YOLO)](#13-image-segmentation-yolo) | Segments and labels objects in images with Ultralytics YOLOv8-seg through a Gradio app. |
-
 | 14 | [Profit/Loss Classification](#14-profitloss-classification-and-loss-prevention) | Random Forest classifier that predicts loss-making orders and shows where losses come from (scikit-learn, pandas). |
-
 | 15 | [Agentic AI Frameworks](#agentic-ai-frameworks-explored) | Small agents built with AutoGen, Phidata, LangChain Agents and smolagents. |
 
 ---
